@@ -6,6 +6,7 @@ A basic JSON list of websites of a group of friends, TCP.
 - Evan - https://www.evanoctave.dev
 - Patrick - https://projectpatatoe.pt23.net
 - Caden - https://www.cadensantiago.com
+- Tina - https://tinale.dev
 
 # JSON Scheme
 The JSON file just has 2 properties required. Whether you add an additional property, is wholly dependent on the receiving client to use that data.
